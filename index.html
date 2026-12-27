@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kole Tharun | Computer Science Student &amp; Aspiring Software Engineer</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Kole Tharun, a Computer Science and Engineering student at Geethanjali Institute of Science and Technology, Nellore. Explore internships, projects in Python, React, and OpenCV, education, and contact details."
+    />
+    <meta name="author" content="Kole Tharun" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b1120" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Kole Tharun" />
+    <meta property="og:title" content="Kole Tharun | Computer Science Student &amp; Aspiring Software Engineer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Kole Tharun featuring internships, academic software and robotics projects, technical skills, education, certifications, and resume."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Kole Tharun | Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Computer Science Student and Aspiring Software Engineer — Python, Full Stack, Computer Vision &amp; Web Development."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header class="site-header" id="site-header">
+      <nav class="container nav-bar" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Kole Tharun home">
+          <span class="brand-mark" aria-hidden="true">KT</span>
+          <span class="brand-name">Kole Tharun</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-controls="nav-menu"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav-menu" id="nav-menu">
+          <ul class="nav-links">
+            <li><a class="nav-link active" href="#home">Home</a></li>
+            <li><a class="nav-link" href="#about">About</a></li>
+            <li><a class="nav-link" href="#skills">Skills</a></li>
+            <li><a class="nav-link" href="#experience">Experience</a></li>
+            <li><a class="nav-link" href="#projects">Projects</a></li>
+            <li><a class="nav-link" href="#education">Education</a></li>
+            <li><a class="nav-link" href="#certifications">Certifications</a></li>
+            <li><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <a
+            class="btn btn-nav-resume"
+            href="./resume.pdf"
+            download="Kole_Tharun_Resume.pdf"
+            data-resume-download
+          >
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero-section" id="home" aria-labelledby="hero-name">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="hero-meta">B.Tech CSE &middot; Expected 2027 &middot; Nellore, India</p>
+            <h1 class="hero-title" id="hero-name">Kole Tharun</h1>
+            <p class="hero-role">Computer Science Student <span class="role-divider" aria-hidden="true">|</span> Aspiring Software Engineer</p>
+            <p class="hero-intro">
+              I am a motivated Computer Science and Engineering student with a strong foundation in
+              programming, problem-solving and software development. I am passionate about building
+              practical technology solutions and continuously improving my technical skills.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                <span>View My Projects</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="./resume.pdf"
+                download="Kole_Tharun_Resume.pdf"
+                data-resume-download
+              >
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download Resume</span>
+              </a>
+              <a class="btn btn-ghost" href="#contact">Contact Me</a>
+            </div>
+
+            <div class="hero-socials" aria-label="Social profiles">
+              <a
+                class="social-link"
+                href="https://github.com/Tharunkole"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-social="github"
+                aria-label="GitHub profile (Tharunkole)"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a
+                class="social-link"
+                href="https://www.linkedin.com/in/tharun-kole-74179a394/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-social="linkedin"
+                aria-label="LinkedIn profile (Kole Tharun)"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="portrait-frame">
+              <div class="portrait-backdrop" aria-hidden="true"></div>
+              <figure class="portrait-figure">
+                <img
+                  id="profile-image"
+                  class="portrait-img"
+                  src="./profile.jpeg"
+                  alt="Kole Tharun profile photograph"
+                  loading="eager"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section section-alt" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">01 &middot; Profile</p>
+            <h2 class="section-title" id="about-heading">About Me</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <p>
+                I am currently pursuing a Bachelor of Technology in Computer Science and Engineering
+                at Geethanjali Institute of Science and Technology, Nellore, with a current CGPA of
+                8.68. I have practical experience in Python programming, full-stack development and
+                academic projects involving computer vision, robotics and web applications.
+              </p>
+              <p>
+                Through internships and academic projects, I have developed my programming,
+                debugging, teamwork and problem-solving skills. I am eager to contribute to
+                meaningful software development projects while continuously learning emerging
+                technologies.
+              </p>
+            </div>
+
+            <div class="stat-grid reveal" aria-label="Academic and experience highlights">
+              <div class="stat-card">
+                <span class="stat-value">8.68<span class="stat-unit">/10</span></span>
+                <span class="stat-label">Current CGPA</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">2</span>
+                <span class="stat-label">Internships</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">2</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-value">2027</span>
+                <span class="stat-label">Expected Graduation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="section" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">02 &middot; Capabilities</p>
+            <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+            <p class="section-subtitle">
+              Core languages, tools, and technologies from my coursework, internships, and projects.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </span>
+                <h3 class="skill-category">Programming Languages</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-chip">Python</li>
+                <li class="skill-chip">C</li>
+                <li class="skill-chip">Java</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                  </svg>
+                </span>
+                <h3 class="skill-category">Databases</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-chip">MySQL</li>
+                <li class="skill-chip">MongoDB</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                  </svg>
+                </span>
+                <h3 class="skill-category">Development Tools</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-chip">Git</li>
+                <li class="skill-chip">GitHub</li>
+                <li class="skill-chip">Visual Studio Code</li>
+                <li class="skill-chip">Postman</li>
+                <li class="skill-chip">PyCharm</li>
+              </ul>
+            </article>
+
+            <article class="skill-card reveal">
+              <div class="skill-card-head">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2l2.4 7.2L21.6 12l-7.2 2.4L12 21.6l-2.4-7.2L2.4 12l7.2-2.4L12 2z" />
+                  </svg>
+                </span>
+                <h3 class="skill-category">AI &amp; Generative AI</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-chip">Google Gemini</li>
+                <li class="skill-chip">Prompt Engineering</li>
+                <li class="skill-chip">AI Content Generation</li>
+              </ul>
+            </article>
+
+            <article class="skill-card skill-card-wide reveal">
+              <div class="skill-card-head">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <rect x="9" y="9" width="6" height="6" />
+                    <line x1="9" y1="1" x2="9" y2="4" />
+                    <line x1="15" y1="1" x2="15" y2="4" />
+                    <line x1="9" y1="20" x2="9" y2="23" />
+                    <line x1="15" y1="20" x2="15" y2="23" />
+                    <line x1="20" y1="9" x2="23" y2="9" />
+                    <line x1="20" y1="14" x2="23" y2="14" />
+                    <line x1="1" y1="9" x2="4" y2="9" />
+                    <line x1="1" y1="14" x2="4" y2="14" />
+                  </svg>
+                </span>
+                <h3 class="skill-category">Additional Project Technologies</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-chip">React</li>
+                <li class="skill-chip">OpenCV</li>
+                <li class="skill-chip">ESP32-CAM</li>
+                <li class="skill-chip">Arduino IDE</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Internship Experience Section -->
+      <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">03 &middot; Experience</p>
+            <h2 class="section-title" id="experience-heading">Internship Experience</h2>
+          </div>
+
+          <ol class="timeline" aria-label="Internship timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">June 2026 – July 2026</span>
+                </div>
+                <h3 class="timeline-role">Python Intern</h3>
+                <p class="timeline-org">Code Alpha</p>
+                <ul class="timeline-points">
+                  <li>Developed Python-based applications using core programming concepts.</li>
+                  <li>Solved practical programming tasks.</li>
+                  <li>
+                    Applied object-oriented programming, file handling and data structures to build
+                    efficient solutions.
+                  </li>
+                </ul>
+              </article>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">April 2026 – June 2026</span>
+                  <span class="timeline-badge">In collaboration with APSCHE</span>
+                </div>
+                <h3 class="timeline-role">Python Full Stack Intern</h3>
+                <p class="timeline-org">ExcelR EdTech Pvt. Ltd.</p>
+                <ul class="timeline-points">
+                  <li>
+                    Completed a short-term Python Full Stack internship in collaboration with
+                    APSCHE.
+                  </li>
+                  <li>Gained exposure to frontend and backend development.</li>
+                  <li>Worked with Python and React fundamentals.</li>
+                  <li>Collaborated with peers on coding exercises and debugging.</li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">04 &middot; Selected Work</p>
+            <h2 class="section-title" id="projects-heading">Projects</h2>
+            <p class="section-subtitle">
+              Academic and team engineering projects with clear technology stacks and individual
+              ownership.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card reveal">
+              <div class="project-body">
+                <div class="project-card-top">
+                  <span class="icon-box" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="3" y="10" width="18" height="9" rx="2" />
+                      <circle cx="8" cy="14.5" r="1.5" />
+                      <circle cx="16" cy="14.5" r="1.5" />
+                      <path d="M9 10V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v4" />
+                      <line x1="12" y1="2" x2="12" y2="5" />
+                    </svg>
+                  </span>
+                  <div class="project-meta">
+                    <span class="project-date">April 2026</span>
+                    <span class="project-type">Computer Vision &amp; Robotics</span>
+                  </div>
+                </div>
+
+                <h3 class="project-title">Robotic Rover Assisted Plastic Sorting System</h3>
+                <p class="project-description">
+                  An autonomous robotic rover designed to detect, collect and segregate plastic
+                  waste using computer vision and sensor-based navigation.
+                </p>
+
+                <ul class="tech-list" aria-label="Technologies used">
+                  <li>
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="16 18 22 12 16 6" />
+                      <polyline points="8 6 2 12 8 18" />
+                    </svg>
+                    <span>Python</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                      <circle cx="12" cy="13" r="4" />
+                    </svg>
+                    <span>ESP32-CAM</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                      <circle cx="12" cy="12" r="3" />
+                    </svg>
+                    <span>OpenCV</span>
+                  </li>
+                  <li>
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="4" y="4" width="16" height="16" rx="2" />
+                      <rect x="9" y="9" width="6" height="6" />
+                    </svg>
+                    <span>Arduino IDE</span>
+                  </li>
+                </ul>
+
+                <div class="project-details">
+                  <h4 class="project-subheading">Key Features</h4>
+                  <ul class="detail-list">
+                    <li>Real-time plastic object detection using ESP32-CAM and OpenCV.</li>
+                    <li>Sensor-based obstacle detection.</li>
+                    <li>Autonomous rover navigation.</li>
+                    <li>Robotic arm mechanism for plastic waste collection and segregation.</li>
+                    <li>Promotes efficient waste management and reduces manual effort.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal">
+              <div class="project-body">
+                <div class="project-card-top">
+                  <span class="icon-box" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="2" y="3" width="20" height="14" rx="2" />
+                      <line x1="8" y1="21" x2="16" y2="21" />
+                      <line x1="12" y1="17" x2="12" y2="21" />
+                      <path d="M9 10l2 2 4-4" />
+                    </svg>
+                  </span>
+                  <div class="project-meta">
+                    <span class="project-date">June 2026</span>
+                    <span class="project-type">Team Web Application</span>
+                  </div>
+                </div>
+
+                <h3 class="project-title">Online Exam Simulator</h3>
+                <p class="project-description">
+                  A team-developed online examination platform supporting multiple-choice and
+                  coding-based questions.
+                </p>
+
+                <ul class="tech-list" aria-label="Technologies used">
+                  <li>
+                    <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="2" />
+                      <ellipse cx="12" cy="12" rx="10" ry="4" />
+                      <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+                      <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
+                    </svg>
+                    <span>React</span>
+                  </li>
+                </ul>
+
+                <div class="contribution-split">
+                  <div class="team-context-box">
+                    <h4 class="project-subheading">Team Achievement</h4>
+                    <p>
+                      Collaborated as part of a team to build an online exam simulator supporting
+                      both MCQ and coding-based question formats.
+                    </p>
+                  </div>
+
+                  <div class="project-details">
+                    <h4 class="project-subheading">My Individual Contributions</h4>
+                    <ul class="detail-list">
+                      <li>Implemented and tested countdown timer functionality.</li>
+                      <li>Developed automatic exam submission when the timer expires.</li>
+                      <li>Performed functional testing of question navigation.</li>
+                      <li>Tested examination submission flows.</li>
+                      <li>Contributed to improving the reliability of the examination experience.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section class="section section-alt" id="education" aria-labelledby="education-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">05 &middot; Academics</p>
+            <h2 class="section-title" id="education-heading">Education</h2>
+          </div>
+
+          <ol class="timeline" aria-label="Education timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card education-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2023 – Expected 2027</span>
+                  <span class="score-badge">CGPA: 8.68/10</span>
+                </div>
+                <h3 class="timeline-role">Geethanjali Institute of Science and Technology</h3>
+                <p class="timeline-org">Bachelor of Technology in Computer Science and Engineering</p>
+                <p class="timeline-location">Nellore, India</p>
+              </article>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card education-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2021 – 2023</span>
+                  <span class="score-badge">Percentage: 90.5%</span>
+                </div>
+                <h3 class="timeline-role">Narayana Junior College</h3>
+                <p class="timeline-org">Intermediate — Physics, Chemistry and Mathematics</p>
+                <p class="timeline-location">Nellore, India</p>
+              </article>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <article class="timeline-card education-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2020 – 2021</span>
+                  <span class="score-badge">Percentage: 99.5%</span>
+                </div>
+                <h3 class="timeline-role">Narayana English Medium High School</h3>
+                <p class="timeline-org">Secondary School Certificate (SSC)</p>
+                <p class="timeline-location">Nellore, India</p>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Certifications Section -->
+      <section class="section" id="certifications" aria-labelledby="certifications-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">06 &middot; Credentials</p>
+            <h2 class="section-title" id="certifications-heading">Certifications</h2>
+          </div>
+
+          <div class="cert-grid">
+            <article class="cert-card reveal">
+              <div class="cert-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </span>
+                <span class="cert-year">2026</span>
+              </div>
+              <h3 class="cert-title">Python Programming Internship Certificate</h3>
+              <p class="cert-issuer">CodeAlpha</p>
+              <div class="cert-actions">
+                <a
+                  class="btn btn-secondary btn-cert"
+                  href="https://drive.google.com/file/d/1r6ZkrOnECHZRsC9N5Tl_BG_m21GtaxYq/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cert-link="codeAlpha"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="cert-card reveal">
+              <div class="cert-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="6" />
+                    <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+                  </svg>
+                </span>
+                <span class="cert-year">2026</span>
+              </div>
+              <h3 class="cert-title">Python Full Stack Internship Certificate</h3>
+              <p class="cert-issuer">ExcelR EdTech (APSCHE)</p>
+              <div class="cert-actions">
+                <a
+                  class="btn btn-secondary btn-cert"
+                  href="https://drive.google.com/file/d/1dvM0IMiY-U5i4zMtBylNYH8ZGBI-aVvM/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cert-link="excelR"
+                >
+                  <span>View Certificate</span>
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-label">07 &middot; Get in Touch</p>
+            <h2 class="section-title" id="contact-heading">Contact</h2>
+            <p class="section-subtitle">
+              Open to software engineering internships, campus placement opportunities, and project
+              collaborations.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <div class="contact-card">
+                <h3 class="contact-card-title">Kole Tharun</h3>
+                <p class="contact-card-role">Computer Science Student &middot; B.Tech (2023 – 2027)</p>
+
+                <ul class="contact-list">
+                  <li class="contact-item">
+                    <span class="icon-box icon-box-sm" aria-hidden="true">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      </svg>
+                    </span>
+                    <div class="contact-detail">
+                      <span class="contact-label">Email</span>
+                      <div class="contact-value-row">
+                        <a href="mailto:tharunkole8@gmail.com">tharunkole8@gmail.com</a>
+                        <button
+                          type="button"
+                          class="copy-btn"
+                          data-copy-email
+                          aria-label="Copy email address"
+                          title="Copy email"
+                        >
+                          <svg class="icon icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </li>
+
+                  <li class="contact-item">
+                    <span class="icon-box icon-box-sm" aria-hidden="true">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <div class="contact-detail">
+                      <span class="contact-label">Phone</span>
+                      <a href="tel:+917288065342">+91 7288065342</a>
+                    </div>
+                  </li>
+
+                  <li class="contact-item">
+                    <span class="icon-box icon-box-sm" aria-hidden="true">
+                      <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <div class="contact-detail">
+                      <span class="contact-label">Location</span>
+                      <span>Nellore, Andhra Pradesh, India</span>
+                    </div>
+                  </li>
+                </ul>
+
+                <div class="contact-profiles">
+                  <a
+                    class="profile-pill"
+                    href="https://www.linkedin.com/in/tharun-kole-74179a394/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-social="linkedin"
+                    aria-label="LinkedIn profile (Kole Tharun)"
+                  >
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+                    </svg>
+                    <span>LinkedIn &middot; Tharun Kole</span>
+                  </a>
+                  <a
+                    class="profile-pill"
+                    href="https://github.com/Tharunkole"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-social="github"
+                    aria-label="GitHub profile (Tharunkole)"
+                  >
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                    </svg>
+                    <span>GitHub &middot; Tharunkole</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-direct-wrap reveal">
+              <div class="contact-direct-card">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <h3 class="direct-title">Send a Direct Email</h3>
+                <p class="direct-description">
+                  Prefer reaching out directly? Send an email for software engineering internships,
+                  campus placement opportunities, or technical collaborations.
+                </p>
+
+                <div class="direct-actions">
+                  <a
+                    class="btn btn-primary"
+                    href="mailto:tharunkole8@gmail.com?subject=Software%20Engineering%20Opportunity"
+                  >
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="22" y1="2" x2="11" y2="13" />
+                      <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                    <span>Email Kole Tharun</span>
+                  </a>
+                  <button type="button" class="btn btn-secondary" data-copy-email>
+                    <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                    </svg>
+                    <span>Copy Email Address</span>
+                  </button>
+                </div>
+
+                <div class="direct-topics">
+                  <p class="direct-topics-label">Quick subjects</p>
+                  <div class="topic-links">
+                    <a
+                      class="topic-pill"
+                      href="mailto:tharunkole8@gmail.com?subject=Internship%20Opportunity"
+                    >Internship Opportunity</a>
+                    <a
+                      class="topic-pill"
+                      href="mailto:tharunkole8@gmail.com?subject=Campus%20Placement%20Inquiry"
+                    >Campus Placement</a>
+                    <a
+                      class="topic-pill"
+                      href="mailto:tharunkole8@gmail.com?subject=Project%20Collaboration"
+                    >Project Collaboration</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <span class="brand-mark" aria-hidden="true">KT</span>
+            <span class="brand-name">Kole Tharun</span>
+          </a>
+          <p class="footer-tagline">Computer Science Student &amp; Aspiring Software Engineer</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer quick links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-actions">
+          <a
+            class="footer-icon-link"
+            href="https://github.com/Tharunkole"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-social="github"
+            aria-label="GitHub profile"
+          >
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+            </svg>
+          </a>
+          <a
+            class="footer-icon-link"
+            href="https://www.linkedin.com/in/tharun-kole-74179a394/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-social="linkedin"
+            aria-label="LinkedIn profile"
+          >
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z" />
+            </svg>
+          </a>
+          <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="18 15 12 9 6 15" />
+            </svg>
+            <span>Back to Top</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Kole Tharun. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
